@@ -1,0 +1,48 @@
+[
+  {
+    "slot_id": "AGD-001",
+    "medico_simulado": "Dr(a). Simulado A",
+    "especialidade": "Pronto Atendimento / Clinica Medica",
+    "prioridade_suportada": [
+      "alta",
+      "moderada",
+      "baixa"
+    ],
+    "horario": "2026-11-25 08:30",
+    "disponivel": true
+  },
+  {
+    "slot_id": "AGD-002",
+    "medico_simulado": "Dr(a). Simulado B",
+    "especialidade": "Cardiologia",
+    "prioridade_suportada": [
+      "alta",
+      "moderada"
+    ],
+    "horario": "2026-11-25 09:30",
+    "disponivel": true
+  },
+  {
+    "slot_id": "AGD-003",
+    "medico_simulado": "Dr(a). Simulado C",
+    "especialidade": "Ortopedia",
+    "prioridade_suportada": [
+      "moderada",
+      "baixa"
+    ],
+    "horario": "2026-11-25 14:00",
+    "disponivel": false,
+    "reservado_para_caso_simulado": "PAC-SIM-001"
+  },
+  {
+    "slot_id": "AGD-004",
+    "medico_simulado": "Dr(a). Simulado D",
+    "especialidade": "Clinica Medica",
+    "prioridade_suportada": [
+      "moderada",
+      "baixa"
+    ],
+    "horario": "2026-11-26 10:00",
+    "disponivel": true
+  }
+]
