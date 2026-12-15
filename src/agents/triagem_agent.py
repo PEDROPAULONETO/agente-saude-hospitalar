@@ -1,7 +1,7 @@
 import re
 from typing import Any, List
-from langchain_core.prompts import ChatPromptTemplate
-from pydantic import BaseModel, Field
+from langchain_core.prompts import ChatPromptTemplate  # type: ignore[import-not-found]
+from pydantic import BaseModel, Field  # type: ignore[import-not-found]
 
 from src.guardrails.input_guardrail import InputGuardrail, InputGuardrailResult
 from src.guardrails.output_guardrail import OutputGuardrail

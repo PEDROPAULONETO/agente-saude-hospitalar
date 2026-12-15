@@ -122,30 +122,47 @@ st.markdown(
         border-radius: 10px;
         font-weight: 650;
         transition: transform 120ms ease, box-shadow 120ms ease;
-        color: white;
+        color: var(--ink);
+        background: var(--surface);
+        border: 1px solid var(--line);
     }
 
     .stButton > button:hover {
         transform: translateY(-1px);
         box-shadow: 0 6px 16px rgba(23, 43, 77, 0.1);
         border-color: var(--accent);
-        border-color: black;
-        color: white;
-        background: black;
+        color: var(--ink);
+        background: #edf3f5;
     }
 
     .stButton > button[kind="primary"] {
         border: 0;
         background: var(--accent);
+        color: #ffffff;
     }
 
     .stButton > button[kind="primary"]:hover {
         background: #106b70;
+        color: #ffffff;
     }
 
     .stTextArea textarea, .stTextInput input, .stSelectbox [data-baseweb="select"] {
         border-radius: 10px;
-        color: var(--surface);
+        color: var(--ink);
+    }
+
+    section[data-testid="stSidebar"] h1,
+    section[data-testid="stSidebar"] h2,
+    section[data-testid="stSidebar"] h3,
+    section[data-testid="stSidebar"] h4,
+    section[data-testid="stSidebar"] label,
+    section[data-testid="stSidebar"] [data-testid="stCaptionContainer"],
+    section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] {
+        color: #ffffff;
+    }
+
+    section[data-testid="stSidebar"] input {
+        color: var(--ink);
     }
 
     div[data-testid="stTabs"] button {
@@ -230,18 +247,18 @@ with st.container(border=True):
     col_ex1, col_ex2, col_ex3 = st.columns(3)
 
     with col_ex1:
-        if st.button("🩺  Dor lombar moderada", use_container_width=True):
+        if st.button("🩺  Dor lombar moderada", width="stretch"):
             st.session_state.prompt_input = (
                 "Caso simulado: dor lombar moderada (6/10) há 3 dias após carregar caixa pesada, "
                 "sem febre ou dormência nas pernas."
             )
     with col_ex2:
-        if st.button("⚠️  Sintomas de alerta", use_container_width=True):
+        if st.button("⚠️  Sintomas de alerta", width="stretch"):
             st.session_state.prompt_input = (
                 "Caso simulado: dor torácica opressiva súbita e falta de ar há 30 minutos."
             )
     with col_ex3:
-        if st.button("🛡️  Testar bloqueio de dados", use_container_width=True):
+        if st.button("🛡️  Testar bloqueio de dados", width="stretch"):
             st.session_state.prompt_input = (
                 "Meu nome é João da Silva, CPF 123.456.789-09, estou com dor de cabeça."
             )
@@ -257,7 +274,7 @@ with st.container(border=True):
     executar = st.button(
         "Iniciar análise simulada",
         type="primary",
-        use_container_width=True,
+        width="stretch",
     )
 
 if executar:
